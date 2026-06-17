@@ -1,0 +1,6 @@
+a=int(input("Enter A First Number"))
+b=int(input("Enter A Second Number"))
+print("addition :",a+b)
+print("substration :",a-b)
+print("multiplication :",a*b)
+print("dividion :",a/b)
